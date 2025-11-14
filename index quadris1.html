@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quatris</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Quatris</h1>
+<div id="grid-wrapper" style="position: relative;">
+    <div id="grid"></div>
+    <canvas id="lines" width="320" height="320" 
+        style="position:absolute; top:0; left:0; pointer-events:none;"></canvas>
+</div>
+<p>Turno di: <span id="turn">X</span></p>
+<p>Punteggio X: <span id="scoreX">0</span> | Punteggio O: <span id="scoreO">0</span></p>
+<p id="status"></p>
+<button id="restart">Restart</button>
+
+<script src="script.js"></script>
+</body>
+</html>
